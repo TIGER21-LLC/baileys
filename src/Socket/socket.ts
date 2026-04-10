@@ -449,7 +449,7 @@ export const makeSocket = (config: SocketConfig) => {
 				}
 			}).finish()
 		)
-		await noise.finishInit()
+		noise.finishInit()
 		startKeepAliveRequest()
 	}
 
